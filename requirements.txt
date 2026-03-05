@@ -1,7 +1,0 @@
-fastapi
-uvicorn
-httpx
-polars
-pyarrow
-python-dotenv
-loguru
